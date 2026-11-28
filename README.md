@@ -24,9 +24,15 @@ Hands-on projects, all running locally with Ollama (no API keys needed):
 
 ## Tech I work with
 
-**Backend (core):** PHP, MySQL, REST APIs, JavaScript, Git
-**Frameworks:** [add the ones you use, e.g. Laravel, CodeIgniter, WordPress]
-**AI / GenAI:** Python, RAG, ChromaDB, Ollama, FastAPI, tool calling, prompt engineering, Streamlit
+**Languages:** PHP, Python, JavaScript
+**PHP and CMS:** Laravel, CodeIgniter, WordPress, OpenCart
+**Frontend:** React.js, HTML, CSS
+**Databases:** MySQL, MongoDB, Neo4j
+**APIs and backend:** RESTful APIs, FastAPI
+**AI / GenAI:** RAG, LLMs, AI agents, tool calling, vector databases (ChromaDB), Ollama, prompt engineering
+**AI-assisted development:** Claude Code, GitHub Copilot
+**DevOps and tools:** Git, Jenkins
+**Engineering practices:** Solution Design, Requirement Gathering, Code Quality, Debugging
 
 ## What I bring
 
